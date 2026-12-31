@@ -21,15 +21,15 @@ Built in Java 17 with SQLite, Fragments, Services, and the Storage Access Framew
 
 
 <p align="center">
-  <img width="1920" height="1080" alt="app" src="https://github.com/user-attachments/assets/dea9cdb4-c25c-4fe9-9372-65aff5f10398" />
+  <img width="1920" height="1080" alt="app" src="https://github.com/user-attachments/assets/4fe49d31-783f-4d76-acb1-b94b88b41d02" />
 </p>
 
 <p align="center">
-  <img width="240" alt="home screen" src="https://github.com/user-attachments/assets/eb0e3496-aba4-4fed-a73a-7f2bd9410cd1" />
+  <img width="240" alt="home screen" src="https://github.com/user-attachments/assets/7cd304db-7a94-4bc8-9af6-f8c13cc6bc18" />
   &nbsp;
-  <img width="240" alt="Lock-In Setup" src="https://github.com/user-attachments/assets/4f782185-c624-4e3a-aeb7-e3b25f26f94c" />
+  <img width="240" alt="Lock-In Setup" src="https://github.com/user-attachments/assets/1d0baa66-0d8c-4a35-b7c6-78726dbd6b72" />
   &nbsp;
-  <img width="240" alt="Focus" src="https://github.com/user-attachments/assets/92c88d77-0374-43a8-9d4a-8245865b2221" />
+  <img width="240" alt="Focus" src="https://github.com/user-attachments/assets/a42272ca-48de-47f5-8775-c9285c243bb5" />
 </p>
 
 
