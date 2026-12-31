@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Glowing sky-blue active tab body -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#CC4FC3F7"
+                android:centerColor="#BB0288D1"
+                android:endColor="#CC01579B"
+                android:type="linear" />
+            <corners android:radius="14dp" />
+            <stroke
+                android:width="1.2dp"
+                android:color="#CCB2EBF2" />
+        </shape>
+    </item>
+    <!-- Top glossy dome shine -->
+    <item
+        android:bottom="16dp"
+        android:left="2dp"
+        android:right="2dp"
+        android:top="1.5dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#70FFFFFF"
+                android:endColor="#08FFFFFF"
+                android:type="linear" />
+            <corners
+                android:topLeftRadius="12dp"
+                android:topRightRadius="12dp"
+                android:bottomLeftRadius="4dp"
+                android:bottomRightRadius="4dp" />
+        </shape>
+    </item>
+</layer-list>

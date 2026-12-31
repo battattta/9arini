@@ -1,0 +1,19 @@
+# Local & IDE files
+local.properties
+.idea/
+*.iml
+.gradle/
+.github/modernize/
+
+# Build outputs
+build/
+app/build/
+*.apk
+*.aab
+
+# Coursework docs
+/documents
+
+# OS junk
+.DS_Store
+Thumbs.db

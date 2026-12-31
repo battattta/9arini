@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Translucent dark navy/charcoal WMP11 title bar -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#E02D3E52"
+                android:centerColor="#D91E2B3C"
+                android:endColor="#E6141F2E"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Glossy top white specular highlight -->
+    <item android:bottom="20dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#48FFFFFF"
+                android:endColor="#06FFFFFF"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Crisp bottom hairline divider -->
+    <item android:top="37dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#5580DEEA" />
+        </shape>
+    </item>
+</layer-list>

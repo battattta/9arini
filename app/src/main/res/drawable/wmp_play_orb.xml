@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#80B2EBF2">
+    <item>
+        <layer-list>
+            <!-- Soft glowing outer halo ring -->
+            <item>
+                <shape android:shape="oval">
+                    <solid android:color="#554FC3F7" />
+                </shape>
+            </item>
+            <!-- Metallic silver/aqua bezel -->
+            <item
+                android:bottom="2.5dp"
+                android:left="2.5dp"
+                android:right="2.5dp"
+                android:top="2.5dp">
+                <shape android:shape="oval">
+                    <gradient
+                        android:angle="270"
+                        android:startColor="#FFE0F7FA"
+                        android:centerColor="#FF0288D1"
+                        android:endColor="#FF013A63"
+                        android:type="linear" />
+                </shape>
+            </item>
+            <!-- Convex deep-sapphire-to-cyan glowing orb core -->
+            <item
+                android:bottom="5dp"
+                android:left="5dp"
+                android:right="5dp"
+                android:top="5dp">
+                <shape android:shape="oval">
+                    <gradient
+                        android:gradientRadius="32dp"
+                        android:centerX="0.5"
+                        android:centerY="0.72"
+                        android:startColor="#FF40E0FF"
+                        android:centerColor="#FF0288D1"
+                        android:endColor="#FF01325A"
+                        android:type="radial" />
+                </shape>
+            </item>
+            <!-- Classic WMP11 glossy white top dome highlight -->
+            <item
+                android:bottom="28dp"
+                android:left="11dp"
+                android:right="11dp"
+                android:top="7dp">
+                <shape android:shape="oval">
+                    <gradient
+                        android:angle="270"
+                        android:startColor="#D8FFFFFF"
+                        android:endColor="#08FFFFFF"
+                        android:type="linear" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:id="@android:id/mask">
+        <shape android:shape="oval">
+            <solid android:color="#FFFFFFFF" />
+        </shape>
+    </item>
+</ripple>

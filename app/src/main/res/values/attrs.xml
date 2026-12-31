@@ -1,0 +1,13 @@
+<resources>
+    <attr name="appCanvas" format="color" />
+    <attr name="appBackground" format="reference" />
+    <attr name="appScrim" format="color" />
+    <attr name="appSurface" format="color" />
+    <attr name="appLine" format="color" />
+    <attr name="appInk" format="color" />
+    <attr name="appMuted" format="color" />
+    <attr name="appBrand" format="color" />
+    <attr name="appOnBrand" format="color" />
+    <attr name="appWarning" format="color" />
+    <attr name="appStar" format="color" />
+</resources>

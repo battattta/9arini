@@ -1,0 +1,41 @@
+<resources>
+    <!-- Launcher Icon -->
+    <color name="ic_launcher_background">#F4FCFF</color>
+
+    <!-- Frutiger Aero Palette -->
+    <color name="aero_sky_light">#4FC3F7</color>
+    <color name="aero_sky_dark">#0288D1</color>
+    <color name="aero_aqua_light">#80DEEA</color>
+    <color name="aero_aqua">#00BCD4</color>
+    <color name="aero_green_light">#A5D6A7</color>
+    <color name="aero_green">#66BB6A</color>
+    <color name="aero_white_highlight">#CCFFFFFF</color>
+    <color name="aero_glass_bg">#33FFFFFF</color>
+    <color name="aero_glass_border">#80FFFFFF</color>
+    <color name="aero_glass_dark_bg">#2A0E1A29</color>
+    <color name="aero_glass_dark_border">#4080DEEA</color>
+
+    <!-- App Theme Colors (Dark Frutiger Aero) -->
+    <color name="dark_canvas">#0A131F</color>
+    <color name="dark_scrim">#6B040A12</color>
+    <color name="dark_surface">#16263A</color>
+    <color name="dark_line">#33557A</color>
+    <color name="dark_ink">#FFFFFF</color>
+    <color name="dark_muted">#D0ECF7</color>
+    <color name="dark_brand">#40E0FF</color>
+    <color name="dark_on_brand">#051B2C</color>
+    <color name="dark_warning">#FFE082</color>
+    <color name="dark_star">#FFD54F</color>
+
+    <!-- App Theme Colors (Light Frutiger Aero) -->
+    <color name="light_canvas">#E0F7FA</color>
+    <color name="light_scrim">#73FFFFFF</color>
+    <color name="light_surface">#FFFFFF</color>
+    <color name="light_line">#9ADCE8</color>
+    <color name="light_ink">#061829</color>
+    <color name="light_muted">#0F4C68</color>
+    <color name="light_brand">#01579B</color>
+    <color name="light_on_brand">#FFFFFF</color>
+    <color name="light_warning">#B45309</color>
+    <color name="light_star">#B76E00</color>
+</resources>

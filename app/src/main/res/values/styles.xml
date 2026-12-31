@@ -1,0 +1,58 @@
+<resources>
+    <style name="AppTheme.Dark" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="appCanvas">@color/dark_canvas</item>
+        <item name="appBackground">@drawable/bg_dark</item>
+        <item name="appScrim">@color/dark_scrim</item>
+        <item name="appSurface">@color/dark_surface</item>
+        <item name="appLine">@color/dark_line</item>
+        <item name="appInk">@color/dark_ink</item>
+        <item name="appMuted">@color/dark_muted</item>
+        <item name="appBrand">@color/dark_brand</item>
+        <item name="appOnBrand">@color/dark_on_brand</item>
+        <item name="appWarning">@color/dark_warning</item>
+        <item name="appStar">@color/dark_star</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:colorAccent">@color/aero_aqua</item>
+        <item name="android:colorBackground">@color/dark_canvas</item>
+        <item name="android:textColorPrimary">@color/dark_ink</item>
+        <item name="android:textColorSecondary">@color/dark_muted</item>
+        <item name="android:actionMenuTextColor">@color/dark_ink</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/dark_canvas</item>
+        <item name="android:navigationBarColor">@color/dark_canvas</item>
+        <item name="android:windowBackground">@color/dark_canvas</item>
+        <item name="android:windowAnimationStyle">@style/WindowAnimationTransition</item>
+    </style>
+
+    <style name="AppTheme.Light" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="appCanvas">@color/light_canvas</item>
+        <item name="appBackground">@drawable/bg_light</item>
+        <item name="appScrim">@color/light_scrim</item>
+        <item name="appSurface">@color/light_surface</item>
+        <item name="appLine">@color/light_line</item>
+        <item name="appInk">@color/light_ink</item>
+        <item name="appMuted">@color/light_muted</item>
+        <item name="appBrand">@color/light_brand</item>
+        <item name="appOnBrand">@color/light_on_brand</item>
+        <item name="appWarning">@color/light_warning</item>
+        <item name="appStar">@color/light_star</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:colorAccent">@color/aero_sky_dark</item>
+        <item name="android:colorBackground">@color/light_canvas</item>
+        <item name="android:textColorPrimary">@color/light_ink</item>
+        <item name="android:textColorSecondary">@color/light_muted</item>
+        <item name="android:actionMenuTextColor">@color/light_ink</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/light_canvas</item>
+        <item name="android:navigationBarColor">@color/light_canvas</item>
+        <item name="android:windowBackground">@color/light_canvas</item>
+        <item name="android:windowAnimationStyle">@style/WindowAnimationTransition</item>
+    </style>
+
+    <style name="WindowAnimationTransition">
+        <item name="android:activityOpenEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/fade_out</item>
+    </style>
+</resources>

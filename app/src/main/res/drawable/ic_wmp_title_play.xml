@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:gradientRadius="12dp"
+                android:startColor="#FF40E0FF"
+                android:centerColor="#FF0288D1"
+                android:endColor="#FF013A63"
+                android:type="radial" />
+            <stroke
+                android:width="0.8dp"
+                android:color="#CCB2EBF2" />
+        </shape>
+    </item>
+    <item
+        android:bottom="4dp"
+        android:left="5dp"
+        android:right="3dp"
+        android:top="4dp"
+        android:drawable="@drawable/ic_wmp_play" />
+</layer-list>
