@@ -60,7 +60,7 @@ Built in Java 17 with SQLite, Fragments, Services, and the Storage Access Framew
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/<your-username>/9arini.git
+   git clone https://github.com/battattta/9arini.git
    cd 9arini
    ```
 
