@@ -19,11 +19,18 @@ Built in Java 17 with SQLite, Fragments, Services, and the Storage Access Framew
 
 </div>
 
----
-<img width="1920" height="1080" alt="app" src="https://github.com/user-attachments/assets/dea9cdb4-c25c-4fe9-9372-65aff5f10398" />
-<img width="1080" height="2282" alt="Screenshot_20261231_172503" src="https://github.com/user-attachments/assets/eb0e3496-aba4-4fed-a73a-7f2bd9410cd1" />
-<img width="1080" height="2278" alt="Screenshot_20261231_172547" src="https://github.com/user-attachments/assets/4f782185-c624-4e3a-aeb7-e3b25f26f94c" />
-<img width="1080" height="2270" alt="Screenshot_20261231_172727" src="https://github.com/user-attachments/assets/92c88d77-0374-43a8-9d4a-8245865b2221" />
+
+<p align="center">
+  <img width="1920" height="1080" alt="app" src="https://github.com/user-attachments/assets/dea9cdb4-c25c-4fe9-9372-65aff5f10398" />
+</p>
+
+<p align="center">
+  <img width="240" alt="home screen" src="https://github.com/user-attachments/assets/eb0e3496-aba4-4fed-a73a-7f2bd9410cd1" />
+  &nbsp;
+  <img width="240" alt="Lock-In Setup" src="https://github.com/user-attachments/assets/4f782185-c624-4e3a-aeb7-e3b25f26f94c" />
+  &nbsp;
+  <img width="240" alt="Focus" src="https://github.com/user-attachments/assets/92c88d77-0374-43a8-9d4a-8245865b2221" />
+</p>
 
 
 ## Features
