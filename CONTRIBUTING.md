@@ -1,6 +1,7 @@
 # Contributing to 9arini
 
-Thanks for helping improve **9arini**(/≧▽≦)/ Bug reports, feature suggestions, translations, and pull requests are welcome.
+Thanks for helping improve **9arini**  (/≧▽≦)/  
+Bug reports, feature suggestions, translations, and pull requests are welcome.
 
 ## Reporting Bugs
 
