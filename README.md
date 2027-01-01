@@ -5,7 +5,7 @@
 
 **University exams, courses, and notes in one native Android app.**
 
-Built in Java 17 with SQLite, Fragments, Services, and the Storage Access Framework. Runs smoothly on Android 6.0 through Android 14 with EN/FR localization, Dark/Light themes, and a built-in **Lock In** focus timer.
+Built in Java 17 with SQLite, Fragments, Services and the Storage Access Framework. Runs smoothly on Android 6.0 through Android 14 with EN/FR localization, Dark/Light themes, and a built-in **Lock In** focus timer.
 
 `v1.0-alpha` runs locally on SQLite (`qarini.db`) with built-in sample data while remote backend sync is planned for a future release.
 
