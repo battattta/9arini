@@ -14,6 +14,7 @@ Built in Java 17 with SQLite, Fragments, Services and the Storage Access Framewo
 ![SDK](https://img.shields.io/badge/API-23--34-grey?style=flat-square)
 ![Language](https://img.shields.io/badge/Java-17-orange?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+
 Built by [@battattta](https://github.com/battattta) & [@Ssh-formatik](https://github.com/Ssh-formatik)
 
 [Features](#features) · [Installation](#downloading--installing) · [Build from source](#getting-started-local-development) · [Roadmap](#roadmap) · [Contributing](CONTRIBUTING.md)
