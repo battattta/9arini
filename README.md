@@ -1,6 +1,7 @@
 <div align="center">
 <img alt="9arini logo" width="110" src="https://github.com/user-attachments/assets/b975ec9f-847d-4e53-a77a-58a1ccfc45da" />
-# 9arini
+
+  # 9arini
 
 **University exams, courses, and notes in one native Android app.**
 
