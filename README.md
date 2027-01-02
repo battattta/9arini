@@ -1,5 +1,5 @@
 <div align="center">
-<img alt="9arini logo" width="110" src="https://github.com/user-attachments/assets/2c0275a5-c928-4d5f-a499-7fc650e60fed" />
+<img alt="9arini logo" width="110" src="https://github.com/user-attachments/assets/7d3f7420-39cf-4685-b07f-3b27fc704003" />
 
 # 9arini
 
