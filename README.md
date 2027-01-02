@@ -100,6 +100,11 @@ Pre-built APKs are published on the [**Releases**](../../releases) page:
 * **Contributing:** See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, EN/FR string sync rules, and the required local Android Studio testing checklist.
 * **Security:** See [SECURITY.md](SECURITY.md) for supported Android versions (API 23–34) and how to report vulnerabilities privately.
 
+## Authors & Credits
+
+* **[@battattta](https://github.com/battattta)** — Core app logic, database/SAF architecture, and study archive features
+* **[@Ssh-formatik](https://github.com/Ssh-formatik)** — UI design & layout, and concept/implementation of the **Lock In** focus mode
+
 ## License
 
 This project's source code is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
